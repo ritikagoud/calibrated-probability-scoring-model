@@ -1,6 +1,7 @@
 name: Generate calibration figures
 on:
   workflow_dispatch:
+  # Run automatically when this workflow file is updated.
   push:
     branches: [main]
     paths:
